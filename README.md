@@ -1,4 +1,4 @@
-# terraform-aws-alb-target-group [![Latest Release](https://img.shields.io/github/v/release/QIMA-Marketing/terraform-aws-alb-target-group.svg)](https://github.com/QIMA-Marketing/terraform-aws-alb-target-group/releases/latest)
+# terraform-aws-alb-target-group
 
 ## Requirements
 
